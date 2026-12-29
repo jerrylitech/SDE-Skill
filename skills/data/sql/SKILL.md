@@ -6,7 +6,7 @@ description: >-
   queries with EXPLAIN ANALYZE, or handling transactions, locks, and deadlocks.
 ---
 
-# SQL Back-End Skill
+# SQL Data Skill
 
 ## Core Mental Model
 - **Index for access patterns, not every column**: composite B-Tree index column order follows **equality (`=`) first, then range (`>`, `<`, `BETWEEN`) or `ORDER BY`**.

@@ -1,6 +1,6 @@
 # SDE-Skill
 
-Structured **Agent Skills** (`SKILL.md`) covering Software Development Engineering workflows across **Back-End** and **Front-End**.
+Structured **Agent Skills** (`SKILL.md`) covering Software Development Engineering workflows across **Back-End**, **Front-End**, and **Data**.
 
 ## Structure
 
@@ -14,15 +14,18 @@ SDE-Skill/
     │   ├── c/SKILL.md
     │   ├── java/SKILL.md
     │   ├── spring/SKILL.md
-    │   ├── sql/SKILL.md
     │   ├── android/SKILL.md
     │   └── swift/SKILL.md
-    └── frontend/
-        ├── html/SKILL.md
-        ├── css/SKILL.md
-        ├── javascript/SKILL.md
-        ├── typescript/SKILL.md
-        └── vue/SKILL.md
+    ├── frontend/
+    │   ├── html/SKILL.md
+    │   ├── css/SKILL.md
+    │   ├── javascript/SKILL.md
+    │   ├── typescript/SKILL.md
+    │   └── vue/SKILL.md
+    └── data/
+        ├── sql/SKILL.md
+        ├── spark/SKILL.md
+        └── ray/SKILL.md
 ```
 
 ## Skill Index
@@ -34,7 +37,6 @@ SDE-Skill/
 | **Back-End** | [C](skills/backend/c/SKILL.md) | `sde-c` | Explicit memory ownership, POSIX I/O, ABI boundaries, Valgrind/ASan |
 | **Back-End** | [Java](skills/backend/java/SKILL.md) | `sde-java` | Concurrency/virtual threads, JVM tuning, records, Maven/Gradle |
 | **Back-End** | [Spring](skills/backend/spring/SKILL.md) | `sde-spring` | Spring Boot IoC, `@Transactional` boundaries, JPA/Testcontainers |
-| **Back-End** | [SQL](skills/backend/sql/SKILL.md) | `sde-sql` | Schema design, indexing, `EXPLAIN ANALYZE`, transactions & isolation |
 | **Back-End** | [Android](skills/backend/android/SKILL.md) | `sde-android` | Kotlin, Jetpack Compose, UDF/ViewModel, Coroutines/Flow, Room |
 | **Back-End** | [Swift](skills/backend/swift/SKILL.md) | `sde-swift` | Swift 6 concurrency/actors, value types, SwiftUI, URLSession, ARC |
 | **Front-End** | [HTML](skills/frontend/html/SKILL.md) | `sde-html` | Semantic landmarks, forms, ARIA accessibility, SEO & security |
@@ -42,6 +44,9 @@ SDE-Skill/
 | **Front-End** | [JavaScript](skills/frontend/javascript/SKILL.md) | `sde-javascript` | Event loop, async/fetch, DOM state, ES modules, Vitest/Playwright |
 | **Front-End** | [TypeScript](skills/frontend/typescript/SKILL.md) | `sde-typescript` | Strict types, discriminated unions, boundary validation, `tsc` |
 | **Front-End** | [Vue](skills/frontend/vue/SKILL.md) | `sde-vue` | Vue 3 Composition API, `<script setup>`, Pinia, Vue Router, Vitest |
+| **Data** | [SQL](skills/data/sql/SKILL.md) | `sde-sql` | Schema design, indexing, `EXPLAIN ANALYZE`, transactions & isolation |
+| **Data** | [Spark](skills/data/spark/SKILL.md) | `sde-spark` | PySpark/SQL ETL, Parquet/Iceberg, AQE, shuffle & skew tuning |
+| **Data** | [Ray](skills/data/ray/SKILL.md) | `sde-ray` | Ray Core, Ray Data streaming, actor pools, resource scheduling |
 
 ## Usage as Agent Skills
 
