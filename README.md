@@ -14,6 +14,7 @@ SDE-Skill/
     │   ├── c/SKILL.md
     │   ├── java/SKILL.md
     │   ├── spring/SKILL.md
+    │   ├── redis/SKILL.md
     │   ├── android/SKILL.md
     │   └── swift/SKILL.md
     ├── frontend/
@@ -37,6 +38,7 @@ SDE-Skill/
 | **Back-End** | [C](skills/backend/c/SKILL.md) | `sde-c` | Explicit memory ownership, POSIX I/O, ABI boundaries, Valgrind/ASan |
 | **Back-End** | [Java](skills/backend/java/SKILL.md) | `sde-java` | Concurrency/virtual threads, JVM tuning, records, Maven/Gradle |
 | **Back-End** | [Spring](skills/backend/spring/SKILL.md) | `sde-spring` | Spring Boot IoC, `@Transactional` boundaries, JPA/Testcontainers |
+| **Back-End** | [Redis](skills/backend/redis/SKILL.md) | `sde-redis` | Cache-aside, distributed locks, rate limiting, Streams, Lua |
 | **Back-End** | [Android](skills/backend/android/SKILL.md) | `sde-android` | Kotlin, Jetpack Compose, UDF/ViewModel, Coroutines/Flow, Room |
 | **Back-End** | [Swift](skills/backend/swift/SKILL.md) | `sde-swift` | Swift 6 concurrency/actors, value types, SwiftUI, URLSession, ARC |
 | **Front-End** | [HTML](skills/frontend/html/SKILL.md) | `sde-html` | Semantic landmarks, forms, ARIA accessibility, SEO & security |
